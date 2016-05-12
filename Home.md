@@ -62,55 +62,55 @@ Probar docker para intentar encapsular el entorno del proyecto y que sea similar
 
 **Definición de entidades:**
 * Ingredientes/alimentos:
-* * ID Alimento
-* * Nombre
-* * Categoría/s (opcional)
-* * Descripción (opcional)
-* * Foto (opcional)
-* * Fecha creación
-* * Fecha actualización
-* * Autor (usuario)
+  * ID Alimento
+  * Nombre
+  * Categoría/s (opcional)
+  * Descripción (opcional)
+  * Foto (opcional)
+  * Fecha creación
+  * Fecha actualización
+  * Autor (usuario)
 * Recetas: 
-* * ID Receta
-* * Título
-* * Dificultad
-* * Categoría (opcional)
-* * Número de personas.
-* * Foto/s (opcional)
-* * Descripción (opcional)
-* * Alimentos y cantidad de ellos.
-* * Fecha creación
-* * Fecha actualización
-* * Autor (usuario)
-* * Otra tabla: Historial de recetas de usuarios
-* * * Receta usada por un usuario.
-* * * Fecha
+  * ID Receta
+  * Título
+  * Dificultad
+  * Categoría (opcional)
+  * Número de personas.
+  * Foto/s (opcional)
+  * Descripción (opcional)
+  * Alimentos y cantidad de ellos.
+  * Fecha creación
+  * Fecha actualización
+  * Autor (usuario)
+  * Otra tabla: Historial de recetas de usuarios
+    * Receta usada por un usuario.
+    * Fecha
 * Despensa
-* * ID Despensa
-* * Alimentos, cantidad de ellos
-* * Fecha creación
-* * Fecha actualización
-* * Propietario (usuario)
+  * ID Despensa
+  * Alimentos, cantidad de ellos
+  * Fecha creación
+  * Fecha actualización
+  * Propietario (usuario)
 * Menú
-* * ID Menú
-* * Título
-* * Receta y fecha de consumo de la receta.
-* * Fecha creación
-* * Fecha actualización
-* * Autor (usuario)
+  * ID Menú
+  * Título
+  * Receta y fecha de consumo de la receta.
+  * Fecha creación
+  * Fecha actualización
+  * Autor (usuario)
 * Lista de la compra
-* * ID Lista de la compra
-* * Título
-* * Alimentos, cantidad de ellos
-* * Fecha creación
-* * Fecha actualización
-* * Propietario (usuario)
+  * ID Lista de la compra
+  * Título
+  * Alimentos, cantidad de ellos
+  * Fecha creación
+  * Fecha actualización
+  * Propietario (usuario)
 * Usuarios
-* * ID Usuario
-* * Nombre de usuario
-* * Correo
-* * Contraseña
-* * Fecha de creación
-* * Fecha de última conexión
-* * Activo
-* * Otras preferencias (podría ser otra entidad)
+  * ID Usuario
+  * Nombre de usuario
+  * Correo
+  * Contraseña
+  * Fecha de creación
+  * Fecha de última conexión
+  * Activo
+  * Otras preferencias (podría ser otra entidad)
