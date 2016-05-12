@@ -1,7 +1,8 @@
 **Repositorios:**
-Back: https://github.com/jansete/pantry_manager.back
-Web: https://github.com/jansete/pantry_manager.web
-Arquitectura y tecnologías:
+* Back: https://github.com/jansete/pantry_manager.back
+* Web: https://github.com/jansete/pantry_manager.web
+
+**Arquitectura y tecnologías:**
 Proyecto desacoplado, crear una API REST de la que puedan consumir diferentes tipos de clientes, en nuestro caso será un cliente web.
 Probar docker para intentar encapsular el entorno del proyecto y que sea similar para todos. No parece rápido.
 Back:
