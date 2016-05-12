@@ -6,8 +6,6 @@
 
 Proyecto desacoplado, crear una API REST de la que puedan consumir diferentes tipos de clientes, en nuestro caso será un cliente web.
 
-Probar docker para intentar encapsular el entorno del proyecto y que sea similar para todos. No parece rápido.
-
 **Back:**
 * Node.js -> Versión 5.10.1
 * Restify para crear una API Rest
